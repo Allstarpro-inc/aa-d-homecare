@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AA&D Family Home Care | Compassionate Residential Care in Montgomery County, MD</title>
+    <meta name="description" content="AA&D Family Home Care provides personalized residential home care in Montgomery County, MD. 24/7 supervision, tailored care plans, and a warm home-like environment for seniors.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF8F5;
+            --sage: #8B9D83;
+            --sage-dark: #6B7D63;
+            --terra: #C68B72;
+            --charcoal: #2C2C2C;
+            --warm-gray: #5A5550;
+            --light-sage: #E8EDE6;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            color: var(--charcoal);
+            background: var(--cream);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: 1rem;
+            color: var(--sage-dark);
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            margin-bottom: 0.75rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(250, 248, 245, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid rgba(139, 157, 131, 0.1);
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--sage-dark);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--warm-gray);
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            letter-spacing: 0.03em;
+        }
+
+        .nav-links a:hover {
+            color: var(--sage-dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--light-sage) 0%, rgba(232, 237, 230, 0.3) 100%);
+            opacity: 0.6;
+            z-index: 0;
+            animation: fadeInRight 1s ease-out;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 0.6;
+                transform: translateX(0);
+            }
+        }
+
+        .hero .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 0.8s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--sage);
+            margin-bottom: 1rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            font-weight: 600;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .hero h1 {
+            animation: fadeInUp 0.8s ease-out 0.5s both;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            color: var(--warm-gray);
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1.1rem 2.5rem;
+            background: var(--sage-dark);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            transition: all 0.3s ease;
+            border: 2px solid var(--sage-dark);
+            animation: fadeInUp 0.8s ease-out 0.7s both;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: var(--sage-dark);
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--white);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            margin-bottom: 2rem;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            color: var(--warm-gray);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .credentials {
+            margin-top: 2rem;
+            padding: 2rem;
+            background: var(--light-sage);
+            border-left: 4px solid var(--sage);
+        }
+
+        .credentials h3 {
+            color: var(--sage-dark);
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .credentials ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .credentials li {
+            padding: 0.5rem 0;
+            color: var(--warm-gray);
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .credentials li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--sage);
+            font-weight: bold;
+        }
+
+        .about-visual {
+            background: linear-gradient(135deg, var(--light-sage) 0%, var(--sage) 100%);
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-visual::before {
+            content: 'AA&D';
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 8rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.2);
+            position: absolute;
+        }
+
+        /* Services Section */
+        .services {
+            background: var(--cream);
+        }
+
+        .section-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-intro p {
+            font-size: 1.2rem;
+            color: var(--warm-gray);
+            line-height: 1.8;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            padding: 2.5rem;
+            background: var(--white);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            border-top: 3px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-top-color: var(--terra);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--light-sage);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .service-card h3 {
+            color: var(--charcoal);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--warm-gray);
+            line-height: 1.7;
+        }
+
+        /* Why Choose Section */
+        .why-choose {
+            background: var(--sage-dark);
+            color: var(--white);
+        }
+
+        .why-choose h2 {
+            color: var(--white);
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+        }
+
+        .benefit {
+            text-align: center;
+        }
+
+        .benefit-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            color: var(--terra);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .benefit h3 {
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .benefit p {
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            color: var(--warm-gray);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .info-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item h4 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage);
+            margin-bottom: 0.5rem;
+        }
+
+        .info-item p {
+            font-size: 1rem;
+            margin: 0;
+            color: var(--charcoal);
+        }
+
+        .contact-form {
+            background: var(--cream);
+            padding: 3rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--charcoal);
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--light-sage);
+            background: var(--white);
+            font-family: 'Manrope', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--sage);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--sage-dark);
+            color: var(--white);
+            border: none;
+            font-family: 'Manrope', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-button:hover {
+            background: var(--sage);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 3rem 2rem 2rem;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-tagline {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--light-sage);
+            margin-bottom: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .nav-links {
+                gap: 1.5rem;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero {
+                padding: 6rem 1.5rem 3rem;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+
+            .contact-form {
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .nav-links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">AA&D Family Home Care</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose">Why Choose Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-subtitle">Montgomery County, Maryland</div>
+                <h1>A Home Where Care Feels Like Family</h1>
+                <p class="hero-description">
+                    Personalized residential home care in an intimate, nurturing environment. 
+                    We provide 24/7 support for seniors who need assistance with daily living, 
+                    delivered with compassion and professional expertise.
+                </p>
+                <a href="#contact" class="cta-button">Schedule a Visit</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Led by Excellence in Nursing</h2>
+                    <p class="about-text">
+                        AA&D Family Home Care was founded with a simple belief: every senior deserves 
+                        personalized attention in a warm, home-like setting. Our name honors the three 
+                        children who inspired this mission—a reminder that care should feel like family.
+                    </p>
+                    <p class="about-text">
+                        Unlike large facilities, we maintain an intimate environment with 20 or fewer 
+                        residents, ensuring each person receives individualized care and genuine connection. 
+                        Our approach combines professional medical expertise with the comfort of home.
+                    </p>
+                    <div class="credentials">
+                        <h3>Expert Leadership You Can Trust</h3>
+                        <ul>
+                            <li>Registered Nurse with 20+ years of experience</li>
+                            <li>Master's degree in Nursing</li>
+                            <li>MBA in Healthcare Management</li>
+                            <li>Adjunct Professor of Nursing at Montgomery College</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-visual"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-intro">
+                <h2>Comprehensive Care Tailored to You</h2>
+                <p>
+                    We provide personalized support for seniors who need help with daily activities 
+                    but don't require 24-hour skilled nursing care. Our services are designed to 
+                    maintain dignity, independence, and quality of life.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Personal Care Assistance</h3>
+                    <p>
+                        Compassionate support with Activities of Daily Living (ADLs) including bathing, 
+                        dressing, grooming, and toileting. We help maintain personal dignity and comfort.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💊</div>
+                    <h3>Medication Management</h3>
+                    <p>
+                        Careful oversight of medication schedules and administration, ensuring proper 
+                        dosages and timing for optimal health outcomes.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>24/7 Supervision & Support</h3>
+                    <p>
+                        Live-in caregivers provide constant availability for assistance, safety monitoring, 
+                        and peace of mind for both residents and their families.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Nutritious Meals</h3>
+                    <p>
+                        Wholesome, home-cooked meals prepared with dietary needs in mind. We create a 
+                        communal dining experience that encourages socialization.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Companionship & Socialization</h3>
+                    <p>
+                        Meaningful interaction and engagement opportunities. Our small community setting 
+                        fosters genuine friendships and reduces isolation.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Customized Care Plans</h3>
+                    <p>
+                        Individualized care strategies developed in collaboration with families and healthcare 
+                        providers, adapting to changing needs over time.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose" class="why-choose">
+        <div class="container">
+            <h2>Why Families Choose AA&D</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <div class="benefit-number">01</div>
+                    <h3>Intimate Setting</h3>
+                    <p>
+                        With 20 or fewer residents, we provide the personal attention and care that 
+                        larger facilities simply cannot match.
+                    </p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-number">02</div>
+                    <h3>Professional Expertise</h3>
+                    <p>
+                        Led by an experienced RN with advanced degrees, our care combines compassion 
+                        with clinical excellence.
+                    </p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-number">03</div>
+                    <h3>Affordable Quality</h3>
+                    <p>
+                        Residential home care often costs less than large facilities while providing 
+                        superior personalized attention.
+                    </p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-number">04</div>
+                    <h3>Home-Like Atmosphere</h3>
+                    <p>
+                        A comfortable, familiar environment that promotes wellbeing and feels like 
+                        home, not an institution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Let's Start a Conversation</h2>
+                    <p>
+                        We understand that choosing the right care for your loved one is one of life's 
+                        most important decisions. We invite you to visit us, ask questions, and see 
+                        firsthand the warmth and professionalism that defines AA&D Family Home Care.
+                    </p>
+                    
+                    <div class="info-item">
+                        <h4>Service Area</h4>
+                        <p>Montgomery County, Maryland</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>Get in Touch</h4>
+                        <p>Fill out the form and we'll respond within 24 hours</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Tell us about your needs or questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="footer-tagline">Care That Feels Like Family</p>
+            <p>&copy; 2024 AA&D Family Home Care. All rights reserved.</p>
+            <p>Montgomery County, Maryland</p>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handler (placeholder - will need backend or service like Formspree)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                message: document.getElementById('message').value
+            };
+
+            // For now, just show an alert
+            // Later, you can integrate with Formspree, EmailJS, or your own backend
+            alert('Thank you for your message! We will respond within 24 hours.\n\n(Note: This form needs to be connected to a service like Formspree to actually send emails. See the instructions provided.)');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
